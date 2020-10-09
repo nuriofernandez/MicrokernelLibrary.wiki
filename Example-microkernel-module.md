@@ -1,10 +1,14 @@
 ## Creating an initial startup class.
 
 ```java
-package org.package.to.mainclass;
+package org.packagepath.to.mainclass;
 
 import lombok.Getter;
 import me.nurio.microkernel.modules.Module;
+
+import java.util.Timer;
+import java.util.TimerTask;
+import java.util.concurrent.atomic.AtomicInteger;
 
 public class CounterModule implements Module {
 
@@ -41,5 +45,5 @@ public class CounterModule implements Module {
 
 Your jar file should contain a file named `module.yml` with the main classpath. This file should be placed at the root directory of the generated jar file.
 ```yml
-main: org.package.to.mainclass.CounterModule
+main: "org.packagepath.to.mainclassCounterModule"
 ```
