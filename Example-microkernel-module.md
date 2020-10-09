@@ -29,7 +29,7 @@ public class CounterModule implements Module {
             }
         };
 
-        timer.schedule(task, 1000L);
+        timer.schedule(task, 1000L, 1000L);
     }
 
     @Override
