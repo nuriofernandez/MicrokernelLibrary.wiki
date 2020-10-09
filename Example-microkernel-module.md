@@ -1,4 +1,8 @@
+## Creating an initial startup class.
+
 ```java
+package org.package.to.mainclass;
+
 import lombok.Getter;
 import me.nurio.microkernel.modules.Module;
 
@@ -31,4 +35,11 @@ public class CounterModule implements Module {
     }
 
 }
+```
+
+## Setting the initial startup class.
+
+Your jar file should contain a file named `module.yml` with the main classpath. This file should be placed at the root directory of the generated jar file.
+```yml
+main: org.package.to.mainclass.CounterModule
 ```
