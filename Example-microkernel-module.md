@@ -45,5 +45,5 @@ public class CounterModule implements Module {
 
 Your jar file should contain a file named `module.yml` with the main classpath. This file should be placed at the root directory of the generated jar file.
 ```yml
-main: "org.packagepath.to.mainclassCounterModule"
+main: org.packagepath.to.mainclass.CounterModule
 ```
