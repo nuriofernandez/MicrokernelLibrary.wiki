@@ -4,13 +4,14 @@
 package org.packagepath.to.mainclass;
 
 import lombok.Getter;
-import me.nurio.microkernel.modules.Module;
 
 import java.util.Timer;
 import java.util.TimerTask;
 import java.util.concurrent.atomic.AtomicInteger;
 
-public class CounterModule implements Module {
+import me.nurio.microkernel.modules.KernelModule;
+
+public class CounterModule extends KernelModule {
 
     @Getter private String name = "CounterModule";
     @Getter private String author = "Nurio";
